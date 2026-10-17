@@ -1,0 +1,25 @@
+# Getting started
+
+You need a workbook in the **FFOS 4.0** format (or newer). The version is in the workbook's Settings sheet, cell J1. Older workbooks are refused with a message, so nothing is half-read.
+
+## 1. Open and install
+
+1. On your Android phone, open **https://financial-flow-app.github.io/financial-flow/** in Chrome.
+2. Open the **File** tab and tap **Install app** (or Chrome's menu → **Add to home screen**).
+3. Open it from the home screen from now on. Installed apps are also the ones Android keeps safe when storage runs low.
+
+## 2. Get the workbook onto the phone
+
+Send the `.xlsx` from your PC to the phone, for example with Quick Share or a USB cable.
+
+## 3. Import
+
+**File → Import workbook** → pick the file. The app checks that it's the right kind of workbook and reads its settings, every month's entries and the giving log.
+
+## 4. Your monthly routine
+
+1. If you changed anything in Excel since your last export, import that workbook first. **One side at a time.**
+2. **Dashboard → Fill [month] →**, then type the required balances, check the grey automatic amounts, and add costs, investments and a note.
+3. Add donations during the month as they happen (**Giving**).
+4. **File → Export workbook →** share it to your PC (Quick Share works). The file is named with the date and time, for example `FFOS 2026-10-17 1432.xlsx`.
+5. On the PC, use that file as your workbook and open it in Excel. Excel recalculates when it opens, so it may ask to save even if you change nothing; that's normal.
