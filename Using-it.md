@@ -19,7 +19,7 @@ Pick a month (up to the current one). The status line uses the workbook's wordin
 - **Balances:** required accounts first. Cards and loans: type the amount **owed**, as a positive number. Optional accounts left blank mean "unchanged" (their grey value is last month's).
 - **Income:** the grey amount is automatic, from Settings. Type to override it.
 - **Costs:** family-paid (grey = the usual amount) and one-time.
-- **Investments:** value at month end, and money moved in (+) or out (−).
+- **Investments:** value at month end, and money moved in (+) or out (−). If your keyboard has no minus key, tap **±** beside the "Moved into" field.
 - **Note.**
 - **This month:** the results update as you type.
 

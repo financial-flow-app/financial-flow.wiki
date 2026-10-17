@@ -21,5 +21,5 @@ Send the `.xlsx` from your PC to the phone, for example with Quick Share or a US
 1. If you changed anything in Excel since your last export, import that workbook first. **One side at a time.**
 2. **Dashboard → Fill [month] →**, then type the required balances, check the grey automatic amounts, and add costs, investments and a note.
 3. Add donations during the month as they happen (**Giving**).
-4. **File → Export workbook →** share it to your PC (Quick Share works). The file is named with the date and time, for example `FFOS 2026-10-17 1432.xlsx`.
+4. **File → Export workbook →** share it to your PC (Quick Share works). The file is named with the date and time, for example `FFOS 2026-10-17 2.32 PM.xlsx`.
 5. On the PC, use that file as your workbook and open it in Excel. Excel recalculates when it opens, so it may ask to save even if you change nothing; that's normal.

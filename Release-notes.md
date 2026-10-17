@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.5.1
+
+- A **±** button beside the "Moved into" fields, for phone number pads without a minus key.
+- Export file names show the time in 12-hour form, for example `FFOS 2026-10-18 12.01 AM.xlsx`.
+
+When a new version is ready, the app shows a banner; tap **Update**.
+
 ## 0.5.0, the first release
 
 - Dashboard, Month, Giving and File screens for workbooks in the FFOS 4.0 format.
