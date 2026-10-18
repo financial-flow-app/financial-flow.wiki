@@ -8,10 +8,11 @@ A phone app for a monthly household-finance update and a dashboard, on top of an
 
 ## In short
 
-- **Dashboard:** net worth, liquid cash, investments, amounts owed, money flow, tithe for the quarter, tax lines for the year, goals, accounts and health checks.
+- **Dashboard:** one screen: what needs you, net worth, liquid cash, amounts owed, investments, tithe for the quarter, goals at a glance and accounts.
 - **Month:** the month-end update: balances, income, costs, investments, a note.
 - **Giving:** donations, with whose money it was and whether it's tax-deductible.
-- **File:** import the workbook; export it back through the phone's share sheet.
+- **Goals:** every goal's progress; add and edit them.
+- **☰ More:** History (every month and this year's totals), Import & export, Health checks, About.
 - **Private by design:** your data stays on your phone; the page can't send it anywhere.
 - **Works offline**, and updates only when you tap **Update**.
 

@@ -1,5 +1,14 @@
 # Release notes
 
+## 0.7.0
+
+- **Each tab has one job.** Along the bottom: **Dashboard** (are we OK, and does anything need me?), **Month**, **Giving** and **Goals**. At the top, **☰ More** holds the places you visit now and then: History, Import & export, Health checks and About.
+- **The Dashboard fits one screen:** the most urgent health check, the four numbers, tithe this quarter, a goals line and the accounts. Tap net worth for History, tithe for Giving, goals for the Goals tab.
+- **Goals** has its own tab, with every goal's progress, Add goal and Edit.
+- **History** (under More) shows this year's totals, the average month and every month since the opening date. Tap a month to open it.
+- **Giving** shows the tithe balance and this year's tax-deductible giving at the top.
+- When an export is due, the More button shows a red dot. The phone's Back button returns from a page under More to the menu.
+
 ## 0.6.0
 
 - **Goals can be added, changed and deleted on the Dashboard.** Each goal has an **Edit** button, and **Add goal** sits under the list. The form asks only for what the goal's type needs, and its choices come from your workbook (goal types, numbers to track, account names).
