@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.8.0
+
+- **New accounts and income, on the phone.** Opened a card, a bank account or an investment? Tap **+ Add account** (or **+ Add investment**) in that month, and type its balance. A new job? **+ Add income source**. The **⋯** beside each one renames it, closes it in that month (its balance becomes $0; its history stays), or ends an income source.
+- **The Ledger** replaces the Month tab and History: the month to fill next, this year's totals, the average month and every month. Tap a month to fill or fix it.
+- **No menu.** Health checks open from the warning line on the Dashboard, and the **Workbook** page (export, import, the app's version) from the chip in the top bar, which now always shows "N not exported" or "✓ Up to date".
+
 ## 0.7.0
 
 - **Each tab has one job.** Along the bottom: **Dashboard** (are we OK, and does anything need me?), **Month**, **Giving** and **Goals**. At the top, **☰ More** holds the places you visit now and then: History, Import & export, Health checks and About.
