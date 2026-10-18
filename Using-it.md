@@ -10,6 +10,7 @@ The same numbers and wording as the workbook's own Dashboard.
 - **Tithe balance** for this quarter: "given $X of $Y owed".
 - **Tax this year:** taxable income received, the part with no tax withheld, and tax-deductible giving.
 - **Goals**, **accounts** and **health checks** (missing balances, estimates, negative spending, balances rising three months in a row, and more).
+- **Add goal** and **Edit** on the Goals card. The form asks only for what the type needs: a target, what it's based on (Percentage and Multiple), where the current value comes from, an account (with Specific Account) and a date (Save By Date). Tithe Balance needs only a name. Export writes goals into Settings; the order is the order of the rows there.
 - A red reminder appears when entries have waited a month without an export.
 
 ## Month
