@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.8.1
+
+- **Safer updates.** A new version is kept only if every one of its files arrived complete and current. Otherwise the version you have keeps working, and the app tries again next time.
+
 ## 0.8.0
 
 - **New accounts and income, on the phone.** Opened a card, a bank account or an investment? Tap **+ Add account** (or **+ Add investment**) in that month, and type its balance. A new job? **+ Add income source**. The **⋯** beside each one renames it, closes it in that month (its balance becomes $0; its history stays), or ends an income source.
