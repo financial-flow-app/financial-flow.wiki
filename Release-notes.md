@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.8.2
+
+- **Clearer balances.** Every balance is as of the last day of the month. For a card or loan, type what was owed that day: its current balance, not the statement. Paying a card early or in parts doesn't change your spending, as long as every balance is from the same day.
+
 ## 0.8.1
 
 - **Safer updates.** A new version is kept only if every one of its files arrived complete and current. Otherwise the version you have keeps working, and the app tries again next time.

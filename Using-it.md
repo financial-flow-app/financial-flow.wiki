@@ -35,7 +35,7 @@ One screen, no scrolling. The same numbers and wording as the workbook's own Das
 
 The status line uses the workbook's wording: ✓ Done, ⚠ Needs balances, In progress, ⚠ Previous month missing, ⚠ Check: spending < 0, History only.
 
-- **Balances:** required accounts first. Cards and loans: type the amount **owed**, as a positive number. Optional accounts left blank mean "unchanged" (their grey value is last month's).
+- **Balances:** required accounts first. Every balance is as of the **last day of the month**. Cards and loans: type what was **owed** that day, as a positive number: the current balance, not the statement balance. Optional accounts left blank mean "unchanged" (their grey value is last month's).
 - **Income:** the grey amount is automatic, from the income source's usual pay. Type to override it.
 - **Costs:** family-paid (grey = the usual amount) and one-time.
 - **Investments:** value at month end, and money moved in (+) or out (−). If your keyboard has no minus key, tap **±** beside the "Moved into" field.
