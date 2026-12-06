@@ -1,6 +1,6 @@
 # Getting started
 
-You need a workbook in the **FFOS 4.0** format (or newer). The version is in the workbook's Settings sheet, cell J1. Older workbooks are refused with a message, so nothing is half-read.
+You need a workbook in the **FFOS 4.2** format (FFOS 4.0 and 4.1 also open, without dated deposits). The version is in the workbook's Settings sheet, cell J1. Older workbooks are refused with a message, so nothing is half-read.
 
 ## 1. Open and install
 

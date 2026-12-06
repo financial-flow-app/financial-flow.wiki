@@ -1,5 +1,14 @@
 # Release notes
 
+## 0.9.0
+
+- **Tithe by month, worked out by date.** Tithe is kept by calendar month instead of by quarter. Each dated deposit adds its tithe on its own date; income with no date counts on the 1st of its month; each donation pays down what is owed when it is given, and on the same day pay counts first. When extra giving doesn't carry forward, anything given beyond what is owed is dropped at once.
+- **Dated deposits.** In a month in the Ledger, each tithe-able income source has **+ Add a deposit**. A deposit stays in the month where you added it, and the source's grey amount includes it. Tap one to change or delete it.
+- **Statement closes on day**, from the ⋯ beside an income source: it suggests the month for deposits typed in Excel without one.
+- The Dashboard and Giving show **this month's** tithe; Giving lists **tithe by month**, with any extra that wasn't counted.
+- **Which month a statement goes in:** the month it covers most of (ending on the 1st–15th: the month before; on the 16th or later: that month). Type each statement's own ending balance (cards: the statement's new balance).
+- Needs a workbook in the FFOS 4.2 format for dated deposits; FFOS 4.0 and 4.1 still open.
+
 ## 0.8.2
 
 - **Clearer balances.** Every balance is as of the last day of the month. For a card or loan, type what was owed that day: its current balance, not the statement. Paying a card early or in parts doesn't change your spending, as long as every balance is from the same day.

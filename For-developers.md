@@ -13,14 +13,14 @@ node scripts/stamp.mjs         # after changing any app file: refresh the build 
 | Path | What |
 |---|---|
 | `src/zip.js`, `src/xlsx.js` | Read and patch the workbook; unchanged parts are copied byte for byte |
-| `src/import.js` | Workbook → app data (FFOS 4.0 and newer) |
+| `src/import.js` | Workbook → app data (FFOS 4.0 and newer; the Income log from 4.2) |
 | `src/calc.js` | The workbook's calculations (same column names as its Calc sheet) |
 | `src/dashboard.js`, `src/entry.js` | Dashboard view and entry logic |
 | `src/app.js`, `src/store.js` | Screens and browser storage |
 | `sw.js` | Offline copies and controlled updates |
 | `test/` | Tests; `test/parity/` holds Excel's own results for synthetic scenarios |
 | `scripts/` | Excel checks (Windows with Excel), fixtures, icons, build stamp, test server |
-| `fixtures/` | The blank workbook template (synthetic) |
+| `fixtures/` | The blank workbook template (FFOS 4.2) and the older FFOS 4.0 one (synthetic) |
 
 ## Rules
 
